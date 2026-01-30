@@ -1,0 +1,354 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Segoe UI", sans-serif;
+    /* background-color: beige; */
+}
+
+.main-container {
+    max-width: 1100px;
+    margin: auto;
+    padding: 20px;
+}
+
+.header {
+    background: linear-gradient(135deg, #4b6cb7, #182848);
+    color: white;
+    padding: 30px;
+    text-align: center;
+    border-radius: 10px;
+    margin-bottom: 20px;
+}
+
+.header h1 {
+    width: 100%;
+    font-size: 40px;
+    margin-bottom: 5px;
+}
+
+.tabs {
+    width: 100%;
+    /* background-color: red; */
+    padding: 0px;
+    display: flex;
+    gap: 20px;
+
+    border-bottom: 1px solid gray;
+}
+
+.tabs button {
+    padding: 6px;
+    border: none;
+    font-size: 14px;
+    font-weight: 500;
+    background: none;
+    cursor: pointer;
+}
+
+.tabs button:hover {
+    color: rgb(55, 120, 216);
+    border-bottom: 4px solid rgb(55, 120, 216);
+}
+
+/* .create-btn{
+    transition: all 0.3s;
+}
+.create-btn:hover{
+    font-size: 15px;
+} */
+
+/* create new project card */
+
+.card_container {
+    /* background-color:rgb(243, 238, 238); */
+    margin-top: 15px;
+
+}
+
+
+#first-page {
+    display: flex;
+    justify-content: space-between;
+}
+
+.create-new {
+    width: 49%;
+    background-color: rgb(245, 239, 239);
+    padding: 10px;
+    border-radius: 8px;
+}
+
+.create-new h2 {
+    color: rgb(55, 120, 216);
+    border-bottom: 1px solid rgb(194, 184, 184);
+    padding-bottom: 5px;
+    margin-bottom: 5px;
+    margin-top: 5px;
+}
+
+.dev_name {
+    width: 100%;
+    padding: 5px;
+    border-radius: 4px;
+    border: 1px solid rgb(194, 184, 184);
+    background-color: rgb(243, 238, 238);
+    outline: none;
+    margin-top: 5px;
+    margin-bottom: 5px;
+}
+
+label {
+    font-weight: 500;
+}
+
+.project_name {
+    width: 100%;
+    padding: 5px;
+    border-radius: 4px;
+    border: 1px solid rgb(194, 184, 184);
+    background-color: rgb(243, 238, 238);
+    outline: none;
+    margin-top: 5px;
+    margin-bottom: 5px;
+}
+
+.project_desc {
+    width: 100%;
+    height: 60px;
+    padding: 5px;
+    border-radius: 4px;
+    border: 1px solid rgb(194, 184, 184);
+    background-color: rgb(243, 238, 238);
+    outline: none;
+    margin-top: 5px;
+    margin-bottom: 5px;
+}
+
+#projectCategory {
+    width: 100%;
+    padding: 5px;
+    border-radius: 4px;
+    border: 1px solid rgb(194, 184, 184);
+    background-color: rgb(177, 174, 174);
+    outline: none;
+    margin-top: 5px;
+    margin-bottom: 5px;
+}
+
+#projectStatus {
+    width: 100%;
+    padding: 5px;
+    border-radius: 4px;
+    border: 1px solid rgb(194, 184, 184);
+    background-color: rgb(177, 174, 174);
+    outline: none;
+    margin-top: 5px;
+    margin-bottom: 5px;
+}
+
+.creat-btn {
+    background-color: blue;
+    color: white;
+    padding: 5px;
+    font-weight: 500;
+    border: none;
+    outline: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+/* * project Ideas  styling */
+
+.project-ideas {
+    width: 49%;
+    background-color: rgb(245, 239, 239);
+    padding: 10px;
+    border-radius: 8px;
+}
+
+.project-ideas h2 {
+    border-bottom: 1px solid rgb(228, 220, 220);
+    padding: 5px 0;
+    margin-bottom: 15px;
+    color: rgb(43, 105, 238);
+}
+
+.project-ideas p {
+    padding: 5px;
+    border-bottom: 1px solid rgb(228, 220, 220);
+    margin-top: 5px;
+}
+
+.project-ideas p span {
+    font-weight: 500;
+}
+
+/* * views project styling */
+
+.view-project {
+    width: 100%;
+    background-color: rgb(245, 239, 239);
+    padding: 10px;
+    border-radius: 8px;
+    margin-top: 20px;
+}
+
+.view-project h2 {
+    color: rgb(55, 120, 216);
+    border-bottom: 1px solid rgb(211, 204, 204);
+    padding: 5px;
+    margin-bottom: 10px;
+}
+
+
+#allDeveloper {
+    width: 100%;
+    padding: 5px;
+    border-radius: 4px;
+    margin: 5px 0 15px 0;
+    border: 1px solid rgb(223, 217, 217);
+    outline: none;
+}
+
+
+
+.view-project .card1 {
+    /* background-color: rgb(0, 238, 255); */
+    width: 100% ;
+
+    padding: 10px;
+    border-left: 4px solid #4b6cb7;
+    border-radius: 4px;
+    box-shadow: 0px 0px 0px 0.1px;
+    margin-top: 15px;
+}
+
+.card1 h3 {
+    color: blue;
+}
+
+.card1 p .about {
+    margin-top: 15px;
+}
+
+.card1 .students {
+    display: flex;
+    justify-content: space-between;
+    font-size: 14px;
+    padding: 10px 0;
+    border-bottom: 1px solid rgb(204, 194, 194);
+}
+
+.card1 .category {
+    display: flex;
+    justify-content: space-between;
+    font-size: 14px;
+    padding: 10px 0;
+    border-bottom: 1px solid rgb(204, 194, 194);
+}
+
+
+
+/* *Manage Project Styling */
+.manage-project {
+    width: 100% !important;
+    background-color: rgb(245, 239, 239);
+    padding: 10px;
+    border-radius: 8px;
+    margin-top: 20px;
+}
+
+.manage-project h2 {
+    color: blue;
+    border-bottom: 1px solid rgb(201, 193, 193);
+    padding: 5px;
+    margin-bottom: 10px;
+}
+
+/* .managecards {
+    display: flex;
+    justify-content: space-between;
+    width: 60%;
+    gap: 20px;
+} */
+
+.managecards .managecard1 {
+    /* background-color: red; */
+    width: 80%;
+    padding: 10px;
+    border-left: 4px solid #4b6cb7;
+    border-radius: 4px;
+    box-shadow: 0px 0px 0px 0.1px;
+    margin-top: 10px;
+}
+
+.managecards .managecard1 h3 {
+    color: blue;
+}
+
+.managecards .managecard1 p .about {
+    margin-top: 15px;
+}
+
+.managecards .managecard1 .students {
+    display: flex;
+    justify-content: space-between;
+    font-size: 14px;
+    padding: 10px 0;
+    border-bottom: 1px solid rgb(204, 194, 194);
+}
+
+.managecards .managecard1 .category {
+    display: flex;
+    justify-content: space-between;
+    font-size: 14px;
+    padding: 10px 0;
+    border-bottom: 1px solid rgb(204, 194, 194);
+}
+
+.managecards .card2 {
+    /* background-color: red; */
+    padding: 10px;
+    border-left: 4px solid #4b6cb7;
+    border-radius: 4px;
+    box-shadow: 0px 0px 0px 0.1px;
+    margin-top: 10px;
+}
+
+.managecards .card2 h3 {
+    color: blue;
+}
+
+.managecards.card2 p .about {
+    margin-top: 15px;
+}
+
+.managecards .btns {
+    display: flex;
+    gap: 30px;
+    margin-top: 10px;
+}
+
+.delete-project {
+    border: none;
+    outline: none;
+    color: white;
+    padding: 5px;
+    border-radius: 4px;
+    background-color: rgb(247, 40, 40);
+}
+
+.edit-project {
+    border: none;
+    outline: none;
+    color: white;
+    padding: 5px;
+    border-radius: 4px;
+    background-color: rgb(38, 221, 114);
+}
+
+#first-page {
+    display: flex !important;
+
+}

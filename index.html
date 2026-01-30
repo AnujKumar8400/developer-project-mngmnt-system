@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="main-container">
+        <div class="header">
+            <h1>Developer Project Management System</h1>
+            <p>Track and manage developer projects with ease. All data is saved locally in your browser.</p>
+        </div>
+
+        <!-- Tabs -->
+        <nav class="tabs nav" role="tablist">
+            <button type="button" class="nav-link active create-btn" data-bs-toggle="tab"
+                data-bs-target="#createProject" role="tab">
+                Create Project
+            </button>
+
+            <button type="button" class="nav-link view-btn" data-bs-toggle="tab" data-bs-target="#viewProject"
+                role="tab">
+                View Projects
+            </button>
+
+            <button type="button" class="nav-link manage-btn" data-bs-toggle="tab" data-bs-target="#manageProject"
+                role="tab">
+                Manage Project
+            </button>
+        </nav>
+
+
+        <div class="tab-content">
+            <!-- Create Project -->
+            <div id="createProject" class="tab-pane  fade show active card_container">
+                <div id="first-page">
+                    <div class="create-new ">
+                        <h2>Create New Project</h2>
+                        <label for="developerName">Developer Name</label>
+                        <input type="text" class="dev_name">
+
+                        <label for="projectName">Project Name</label>
+                        <input type="text" class="project_name">
+
+                        <label for="projectdescription">project Description</label>
+                        <textarea name="" class="project_desc"></textarea>
+
+                        <label for="projectType">Project Category</label>
+                        <select id="projectCategory">
+                            <option>Web Development</option>
+                            <option>Mobile App</option>
+                            <option>Backend</option>
+                            <option>UI/UX</option>
+                        </select>
+
+                        <label for="projectStatus"> Project Status</label>
+                        <select id="projectStatus"> Project Status
+                            <option>Planning</option>
+                            <option>In Progress</option>
+                            <option>Completed</option>
+                        </select>
+
+                        <button class="creat-btn" onclick="createProject()">Create Project</button>
+                    </div>
+                    <div class="project-ideas">
+                        <h2>Project Ideas</h2>
+                        <p><span>Expense Tracker - </span> Track daily expenses with cotegories and reports</p>
+                        <p><span>To-Do List App - </span> Track daily expenses with cotegories and reports</p>
+                        <p><span>Weather App - </span> Track daily expenses with cotegories and reports</p>
+                        <p><span>PortFolio Website - </span> Track daily expenses with cotegories and reports</p>
+
+                    </div>
+                </div>
+            </div>
+            <!-- Views Project -->
+            <div class="tab-pane  fade view-project" id="viewProject">
+                <h2>All Developer Projects</h2>
+                <label for="">Filter by Developer</label>
+                <select name="" id="allDeveloper">
+                    <option value=""> All Developer</option>
+                    <option value=""> Anuj Kumar</option>
+                    <option value=""> Arvind Kumar</option>
+                </select>
+                <div class="card1">
+                    <h3>Ashkar School</h3>
+                    <p class="about">This is special kind of school which is created by my own training purpose</p>
+                    <div class="students">
+                        <p><span>Students : </span> Anuj Kumar</p>
+                        <p><span>Status : </span> Completed</p>
+                    </div>
+                    <div class="category">
+                        <p><span>Category: </span> Web Development</p>
+                        <p><span>Created : </span> 29/01/2026</p>
+                    </div>
+
+
+                </div>
+                <!-- <div class="card2">
+                    <h3>Code Cloner</h3>
+                    <p>This is special kind of school which is created by my own training purpose</p>
+                    <div class="students">
+                        <p><span>Students : </span> Anuj Kumar</p>
+                        <p><span>Status : </span> Pending..</p>
+                    </div>
+                    <div class="category">
+                        <p><span>Category: </span> Web Development</p>
+                        <p><span>Created : </span> 29/01/2026</p>
+                    </div>
+                </div> -->
+                <!-- </div> -->
+            </div>
+
+            <!-- * Manage Projects -->
+
+            <div class="tab-pane  fade manage-project" id="manageProject">
+                <h2>Manage Projects</h2>
+                <p>Select a project to edit or delete it.</p>
+
+                <div class="managecards">
+                    <div class="managecard1">
+                        <h3>Ashkar School</h3>
+                        <p>This is special kind of school which is created by my own training purpose</p>
+                        <div class="students">
+                            <p><span>Students : </span> Anuj Kumar</p>
+                            <p><span>Status : </span> Completed</p>
+                        </div>
+                        <div class="category">
+                            <p><span>Category: </span> Web Development</p>
+                            <p><span>Created : </span> 29/01/2026</p>
+                        </div>
+                        <div class="btns">
+                            <button class="delete-project" onclick="deleteProject(mngproject.id)">Delete</button>
+                            <button class="edit-project">Edit</button>
+                        </div>
+
+                    </div>
+                    <!-- <div class="card2">
+                        <h3>Code Cloner</h3>
+                        <p>This is special kind of school which is created by my own training purpose</p>
+                        <div class="students">
+                            <p><span>Students : </span> Anuj Kumar</p>
+                            <p><span>Status : </span> Pending..</p>
+                        </div>
+                        <div class="category">
+                            <p><span>Category: </span> Web Development</p>
+                            <p><span>Created : </span> 29/01/2026</p>
+                        </div>
+                        <div class="btns">
+                            <button class="delete-project">Delete</button>
+                            <button class="edit-project">Edit</button>
+                        </div>
+                    </div> -->
+                </div>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"></script>
+</body>
+
+</html>
